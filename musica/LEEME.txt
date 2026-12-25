@@ -1,0 +1,1 @@
+Elige tu MP3 o WAV desde Editor.html antes de exportar. También puedes colocar el archivo aquí y cambiar song en mensajes/contenido.js.
